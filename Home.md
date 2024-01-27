@@ -4,7 +4,8 @@
 
 ## SportApp
 
-### Tutor Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
+### Tutor 
+Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
 
 ### Integrantes _LAAD.exe_
 
