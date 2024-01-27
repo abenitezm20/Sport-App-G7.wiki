@@ -1,34 +1,33 @@
-Welcome to the Sport-App-G7 wiki!
+# **Maestría en Ingeniería de Software**
 
-<table>
-  <tr>
-    <th>Tablero Proyecto</th>
-    <td><a href="https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68" alt="Proyecto"> Sport-App-G7 </a> </td>
-  </tr>
-  <tr>
-    <th>Grupo</th>
-    <td>Grupo 07</td>
-  </tr>
-  <tr>
-    <th>Integrantes</th>
-    <td>
-      <table>
-        <tr>
-          <th>Nombre</th>
-        </tr>
-        <tr>
-          <td>Laura Cristina Fonseca Gil</td>
-        </tr>
-        <tr>
-          <td>Daniel Armando Ochoa Suarez</td>
-        </tr>
-        <tr>
-          <td>Alexander Contreras Trujillo</td>
-        </tr>
-        <tr>
-          <td>Alexander Benitez Martinez</td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+##  Proyecto Final Grupo 7. Inicio 2024-11 
+
+## SportApp
+
+### Tutor Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
+
+### Integrantes _LAAD.exe_
+
+| Nombre                     | Correo                       | Usuario GitHub    |
+|----------------------------|------------------------------|-------------------|
+|Laura Cristina Fonseca Gil  | lc.fonsecag1@uniandes.edu.co | cris10958         |
+|Alexander Contreras Trujillo| a.contrerast@uniandes.edu.co | alex-archdev      |
+|Alexander Benitez Martinez  | a.benitezm@uniandes.edu.co   | abenitezm20       |
+|Daniel Armando Ochoa Suarez | d.ochoas@uniandes.edu.co     | DanielOchoaSuarez |
+
+### Tablero del proyecto: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
+
+----
+
+## Reglas y compromisos del equipo
+* Realizar una reunión de 30 minutos los martes de cada semana para revisar los entregables y construir el plan de trabajo de la semana, incluyendo el espacio para estudiar el material de la semana en curso.
+
+* Coordinar 2 reuniones cortas por semana donde se revise el avance de las asignaciones y los impedimentos que puedan presentarse para tomar acciones y lograr el plan de trabajo.
+
+* Definir el objetivo de las reuniones que se realicen en el transcurso del proyecto y fijar un tiempo de duración de manera que se aproveche mejor el tiempo.
+
+* En caso de que un integrante no pueda asistir a alguna de las sesiones planificadas, debe avisar al resto del equipo para aplazar la sesión o facilitar la organización del equipo para cumplir con las asignaciones pendientes.
+
+* De acuerdo con las fortalezas de cada integrante del equipo, se realizarán acuerdos colaborativos para potenciar el aprendizaje y el cumplimiento de los objetivos del proyecto.
+
+* Se deben escuchar las diferentes opiniones de los miembros del equipo antes de tomar una decisión que impacte o modifique algún escenario de trabajo.
