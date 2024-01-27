@@ -38,3 +38,14 @@ Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
 * De acuerdo con las fortalezas de cada integrante del equipo, se realizarán acuerdos colaborativos para potenciar el aprendizaje y el cumplimiento de los objetivos del proyecto.
 
 * Se deben escuchar las diferentes opiniones de los miembros del equipo antes de tomar una decisión que impacte o modifique algún escenario de trabajo.
+
+## Responsabilidades del equipo
+Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes actividades para velar por que se ejecuten correctamente:
+
+| Actividad | Responsable |
+|----------------------------|------------------------------|
+|Validar accesos a los sistemas involucrados|Alexander Contreras Trujillo  |
+|Validar que los repositorios esten actualizados| Laura Cristina Fonseca Gil |
+|Verificar que todos los elementos de la entrega esten completados| Daniel Armando Ochoa Suarez|
+|Realizar la entrega en Coursera | Alexander Benitez Martinez |
+
