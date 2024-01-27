@@ -1,8 +1,10 @@
-# **Maestría en Ingeniería de Software**
+# SportApp
+Proyecto Final Grupo 7. Inicio 2024-11 
 
-##  Proyecto Final Grupo 7. Inicio 2024-11 
+##  Datos Generales
 
-## SportApp
+### Descripción
+SportApp busca posicionarse en el mercado como un jugador clave en el segmento de aplicaciones de apoyo y gestión a deportistas no profesionales, apalancando su oferta de valor en el fomento de la salud desde todos sus puntos de vista por lo que requiere la creación de una aplicación con la que pueda brindar un acompañamiento deportivo integral a sus usuarios.
 
 ### Tutor 
 Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
