@@ -1,3 +1,0 @@
-### Equipo de trabajo
-* Integrantes
---------
