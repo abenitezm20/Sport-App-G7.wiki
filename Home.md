@@ -17,6 +17,8 @@
 
 ### Tablero del proyecto: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
 
+### Backlog: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
+
 ----
 
 ## Reglas y compromisos del equipo
