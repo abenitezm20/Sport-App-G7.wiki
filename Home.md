@@ -20,6 +20,8 @@ Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
 
 ### Acta de Constitución de [Proyecto](https://github.com/abenitezm20/Sport-App-G7/files/14074272/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
 
+### Lluvia de Ideas [Miro](https://miro.com/app/board/uXjVN02P-bU=/?share_link_id=237312145315)
+
 ### Tablero del proyecto: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
 
 ### Backlog: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
