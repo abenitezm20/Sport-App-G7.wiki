@@ -40,7 +40,7 @@ Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
 * Se deben escuchar las diferentes opiniones de los miembros del equipo antes de tomar una decisión que impacte o modifique algún escenario de trabajo.
 
 ## Responsabilidades del equipo
-Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes actividades para velar por que se ejecuten correctamente:
+Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes actividades para velar por que se ejecuten correctamente, sin embargo, tanto actividades como responsables podran ser actualizadas durante el transcurso del proyecto:
 
 | Actividad | Responsable |
 |----------------------------|------------------------------|
