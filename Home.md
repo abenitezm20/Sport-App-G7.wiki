@@ -19,6 +19,9 @@ Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
 |Daniel Armando Ochoa Suarez | d.ochoas@uniandes.edu.co     | DanielOchoaSuarez |
 
 ### Acta de Constitución de [Proyecto](https://uniandes-my.sharepoint.com/personal/lc_fonsecag1_uniandes_edu_co/Documents/Proyecto/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
+### Acta de Constitución de [Proyecto](https://github.com/abenitezm20/Sport-App-G7/files/14074272/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
+
+
 
 ### Tablero del proyecto: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
 
