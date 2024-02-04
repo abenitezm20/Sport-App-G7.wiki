@@ -43,11 +43,22 @@ Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes 
 |Realizar la entrega en Coursera | Alexander Benitez Martinez |
 
 ----
+## Gerencia de Proyecto
 
 ### Lluvia de Ideas [Miro](https://miro.com/app/board/uXjVN02P-bU=/?share_link_id=237312145315)
 
 ### Acta de Constitución de [Proyecto](https://github.com/abenitezm20/Sport-App-G7/files/14074272/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
 
-### Tablero del proyecto: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
+### Tablero del [Proyecto](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
 
-### Backlog: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
+### Backlog del [Proyecto](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
+
+----
+## Arquitectura y Diseño del Proyecto
+### Documento del Alcance de [Proyecto](https://miro.com/app/board/uXjVN02P-bU=/?share_link_id=237312145315)
+
+### Hoja de Trabajo con Objetivos, Restricciones y Requisitos de Calidad de [Proyecto](https://github.com/abenitezm20/Sport-App-G7/files/14074272/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
+
+### Estrategia de [Pruebas](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
+
+### Visión de [Arquitectura](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
