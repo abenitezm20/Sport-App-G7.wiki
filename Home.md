@@ -1,6 +1,7 @@
 # SportApp
 Proyecto Final Grupo 7. Inicio 2024-11 
 
+----
 ##  Datos Generales
 
 ### Descripción
@@ -17,16 +18,6 @@ Carlos Andrés Acosta Castro ca.acosta@uniandes.edu.co
 |Alexander Contreras Trujillo| a.contrerast@uniandes.edu.co | alex-archdev      |
 |Alexander Benitez Martinez  | a.benitezm@uniandes.edu.co   | abenitezm20       |
 |Daniel Armando Ochoa Suarez | d.ochoas@uniandes.edu.co     | DanielOchoaSuarez |
-
-### Lluvia de Ideas [Miro](https://miro.com/app/board/uXjVN02P-bU=/?share_link_id=237312145315)
-
-### Acta de Constitución de [Proyecto](https://github.com/abenitezm20/Sport-App-G7/files/14074272/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
-
-### Tablero del proyecto: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
-
-### Backlog: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
-
-----
 
 ## Reglas y compromisos del equipo
 * Realizar una reunión de 30 minutos los martes de cada semana para revisar los entregables y construir el plan de trabajo de la semana, incluyendo el espacio para estudiar el material de la semana en curso.
@@ -51,3 +42,12 @@ Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes 
 |Verificar que todos los elementos de la entrega esten completados| Daniel Armando Ochoa Suarez|
 |Realizar la entrega en Coursera | Alexander Benitez Martinez |
 
+----
+
+### Lluvia de Ideas [Miro](https://miro.com/app/board/uXjVN02P-bU=/?share_link_id=237312145315)
+
+### Acta de Constitución de [Proyecto](https://github.com/abenitezm20/Sport-App-G7/files/14074272/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
+
+### Tablero del proyecto: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
+
+### Backlog: [Sport-App-G7](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
