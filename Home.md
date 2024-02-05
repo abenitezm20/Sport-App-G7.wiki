@@ -55,10 +55,10 @@ Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes 
 
 ----
 ## Arquitectura y Diseño del Proyecto
-### Documento del Alcance de [Proyecto](https://miro.com/app/board/uXjVN02P-bU=/?share_link_id=237312145315)
+### Documento del Alcance de [Proyecto](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/ET2N8i5rCmlGnE8KIKOG2oEBAKEgDt2CbmzLl-ptYmx4Ew?e=z11eIR)
 
-### Hoja de Trabajo con Objetivos, Restricciones y Requisitos de Calidad de [Proyecto](https://github.com/abenitezm20/Sport-App-G7/files/14074272/Acta-de-Constitucion-Proyecto-Grupo7.pdf)
+### Hoja de Trabajo con Objetivos, Restricciones y Requisitos de Calidad de [Proyecto](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EZr9sKYdQG1PjERm8uTiTPsB6mTaBpAvXWHxfDt8k9JAww?e=lMYobG)
 
-### Estrategia de [Pruebas](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68)
+### Estrategia de [Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EZKkWJUEEzZNsPauxTWgr6oBvG-zBz9Buq4r4c0s1UrKpw?e=OcWxl6)
 
-### Visión de [Arquitectura](https://gymtastic.atlassian.net/jira/software/projects/SA/boards/68/backlog?epics=visible)
+### Visión de [Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EZxAHzCvqB1KqsOSZobW12sBGAzH9y7Hs4s9zaC-XsI5bw?e=ML5Slb)
