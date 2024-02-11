@@ -62,3 +62,12 @@ Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes 
 ### Estrategia de [Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EZKkWJUEEzZNsPauxTWgr6oBvG-zBz9Buq4r4c0s1UrKpw?e=OcWxl6)
 
 ### Visión de [Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EZxAHzCvqB1KqsOSZobW12sBGAzH9y7Hs4s9zaC-XsI5bw?e=ML5Slb)
+
+----
+### Escenarios de [Calidad](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/ESK7r2awo0VNlefGYD8oIqoBmIniNHxqWlb5KFg2aZXOzA?e=OsOlli)
+
+### Calculo de Velocidad de [Equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/lc_fonsecag1_uniandes_edu_co/EUpbHU9f95FCoeGAoM78MkgBPcXY-rFwdv0rPHwYbFL7Dw?e=3anxdi)
+
+### Estrategia de [Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EcDQ7t_d5M9Bpce0J5z4Z4IBlyp4eTh0HQNb6vgnxqtcmA?e=IJwTb0)
+
+### Definición de Framework y [Ambientes](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EbW02TwhYQJAtuNHuAbwIW0BY0iOxlWYnIryW0fbLaywaw?e=0znsbx)
