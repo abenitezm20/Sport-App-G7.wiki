@@ -71,3 +71,10 @@ Si bien todo el equipo sera responsable del proyecto, se asignan las siguientes 
 ### Estrategia de [Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EcDQ7t_d5M9Bpce0J5z4Z4IBlyp4eTh0HQNb6vgnxqtcmA?e=IJwTb0)
 
 ### Definición de Framework y [Ambientes](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EbW02TwhYQJAtuNHuAbwIW0BY0iOxlWYnIryW0fbLaywaw?e=0znsbx)
+
+----
+### Arquitectura [Detallada](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EYBNaJi9EDBKjssT-RQn7vgBRyefkheR_TO5lU-b48yWwQ?e=t6jxLN)
+
+### Diseño del [Experimento](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/ESlc5wBchrZImT0OPtnehpUBnB2K_fJoQrsTOSMlh5HecQ?e=Mgtahp)
+
+### Estrategia de [Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/lc_fonsecag1_uniandes_edu_co/EbMIsMWhJFhNs83J6oIiAKQBNLECKlPzAtSODA18kzKm3A?e=Z1ntdD)
